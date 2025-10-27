@@ -1,4 +1,4 @@
-https://github.com/N4-Rinku/zerodha-
+https://zerodha-jet.vercel.app/
 ]
 
 # Getting Started with Create React App
